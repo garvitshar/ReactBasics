@@ -1,0 +1,6 @@
+body{
+  background-color: rgb(212, 171, 178);
+  display: flex;
+  text-align: center;
+  justify-content: center;
+}
