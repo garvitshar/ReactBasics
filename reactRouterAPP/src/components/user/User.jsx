@@ -5,7 +5,7 @@ export default function UserData() {
  const {UserId} = useParams()
     return(
        <>
-       <div className="text-4xl text-black justify-items-center bg-red-300">
+       <div className="text-4xl text-black justify-items-center">
         <h1>Hello We Welcome You :{UserId}</h1>
        </div>
        </>

@@ -8,6 +8,7 @@ import Home from './components/home/Home.jsx'
 import About from './components/About/about.jsx'
 import Contact from './components/Contact/Contact.jsx'
 import UserData from './components/user/User.jsx'
+import GetGit from './components/GitHub/GitHub.jsx'
 
 const router = createBrowserRouter([
   {
@@ -15,7 +16,7 @@ const router = createBrowserRouter([
     element:<Layout/>,
     children:[
       {
-        path:"",
+        path:"/",
         element:<Home/>
       },{
          path:"about",
@@ -31,6 +32,10 @@ const router = createBrowserRouter([
       ,{
          path:"user/:UserId",
         element:<UserData/>
+      }
+      ,{
+         path:"Github",
+        element:<GetGit/>
       }
     ]
   }
